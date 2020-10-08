@@ -58,6 +58,7 @@
       9: {
         id: 9,
         name: 'War',
+        ord: 1,
         lyrics: null,
         artistId: 4,
         albumId: 6
@@ -65,6 +66,7 @@
       10: {
         id: 10,
         name: 'Grounds',
+        ord: 2,
         lyrics: null,
         artistId: 4,
         albumId: 6,
@@ -72,6 +74,7 @@
       11: {
         id: 11,
         name: 'Colossus',
+        ord: 1,
         lyrics: null,
         artistId: 4,
         albumId: 7,
@@ -79,6 +82,7 @@
       12: {
         id: 12,
         name: 'Make Me An Offer I Cannot Refuse',
+        ord: 1,
         lyrics: 'Move me/nMove like the waters I cannot drink...',
         artistId: 5,
         albumId: 8,
