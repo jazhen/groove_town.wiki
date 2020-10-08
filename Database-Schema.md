@@ -51,6 +51,7 @@
 |:--------------|:---------:|:-------------------------------|
 | `id`          | integer   | not null, primary key          |
 | `name`        | string    | not null, indexed              |
+| `ord`         | integer   | not null, indexed              |
 | `lyrics`      | text      |                                |
 | `artist_id`   | integer   | not null, indexed, foreign key |
 | `album_id`    | integer   | not null, indexed, foreign key |
@@ -60,5 +61,6 @@
 - `artist_id` references `artists`
 - `album_id` references `albums`
 - index on `name`
+- index on `ord`
 - index on `artist_id`
 - index on `album_id`
