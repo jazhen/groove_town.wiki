@@ -30,10 +30,9 @@
   - updates an artist
 
 ### `albums`
-- `GET` `/api/artists/:artist_id/albums`
-  - returns all of an artist's albums
+
 - `GET` `/api/artists/:artist_id/albums/:id` 
-  - returns an artist's album
+  - returns an album
 - `POST` `/api/albums` 
   - creates an album
 - `PATCH` `/api/albums/:id` 
