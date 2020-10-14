@@ -1,7 +1,7 @@
-Welcome to the bandcamp_clone wiki!
+Welcome to the ArtistShack wiki!
 
-## Bandcamp_clone Design Documents
-[Bandcamp_clone Live](#)
+## ArtistShack Design Documents
+[ArtistShack Live](https://artistshack.herokuapp.com/#/)
 * [Backend Routes](https://github.com/jazhen/bandcamp_clone/wiki/Backend-Routes)
 * [Database Schema](https://github.com/jazhen/bandcamp_clone/wiki/Database-Schema)
 * [Frontend Routes](https://github.com/jazhen/bandcamp_clone/wiki/Frontend-Routes)
