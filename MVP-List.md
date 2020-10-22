@@ -1,4 +1,4 @@
-Bandcamp_clone, a Bandcamp clone, is an online service where musicians can share their music for others to purchase and stream.
+groovetown, a Bandcamp clone, is an online service where musicians can share their music for others to purchase and stream.
 
 ### 1.   Hosting on Heroku (10/13/2020, 0.5 days)
 
