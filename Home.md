@@ -1,9 +1,9 @@
 Welcome to the groovetown wiki!
 
 ## groovetown Design Documents
-[groovetown Live](https://artistshack.herokuapp.com/#/)
-* [Backend Routes](https://github.com/jazhen/groovetown/wiki/Backend-Routes)
-* [Database Schema](https://github.com/jazhen/groovetown/wiki/Database-Schema)
-* [Frontend Routes](https://github.com/jazhen/groovetown/wiki/Frontend-Routes)
-* [MVP List](https://github.com/jazhen/groovetown/wiki/MVP-List)
-* [Sample State](https://github.com/jazhen/groovetown/wiki/Sample-State)
+[groovetown Live](https://groovetown.herokuapp.com/)
+* [Backend Routes](https://github.com/jazhen/groove_town/wiki/Backend-Routes)
+* [Database Schema](https://github.com/jazhen/groove_town/wiki/Database-Schema)
+* [Frontend Routes](https://github.com/jazhen/groove_town/wiki/Frontend-Routes)
+* [MVP List](https://github.com/jazhen/groove_town/wiki/MVP-List)
+* [Sample State](https://github.com/jazhen/groove_town/wiki/Sample-State)
